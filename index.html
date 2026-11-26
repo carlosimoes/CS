@@ -104,6 +104,7 @@
             <tr><td>AI strategy, budget</td><td>21+ opportunities, 10 prioritised</td><td class="num">Unit4</td></tr>
             <tr><td>Team leadership, hiring</td><td>Team of 10, 3 direct reports</td><td class="num">Unit4</td></tr>
             <tr><td>Architecture, infrastructure</td><td>Shared AI platform, from scratch</td><td class="num">Unit4</td></tr>
+            <tr><td>Agentic platforms, MCP</td><td>Governed agent harness</td><td class="num">Unit4</td></tr>
             <tr><td>Document AI, OCR + LLM</td><td>~800 docs/month, 3 solutions</td><td class="num">Unit4</td></tr>
             <tr><td>Data agents</td><td>Snowflake insight agent</td><td class="num">Unit4</td></tr>
             <tr><td>Validation, reconciliation</td><td>Payroll in 22 countries</td><td class="num">Unit4</td></tr>
@@ -126,8 +127,14 @@
       <h2 id="work-title">Work</h2>
       <p class="section-intro">Every project, what it does and what it runs on</p>
       <details class="work-group">
-        <summary class="work-org">Unit4 <span>Lead AI</span><span class="work-count mono">11 projects</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+        <summary class="work-org">Unit4 <span>Lead AI</span><span class="work-count mono">12 projects</span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
         <div class="cards cards-3">
+          <article class="card card-wide">
+            <h4>Agent harness and AI Control Tower</h4>
+            <p class="result">Agentic platform · architecture by me · team of 3 · proof of concept</p>
+            <p>Unit4&#x27;s internal AI assistant and agent harness, and the control tower that governs it. I designed the architecture and lead the team building it. Chat and coding agents run in a private sandbox per conversation, with safe stop, interrupt, resume and recovery. Every model and MCP tool call (CRM, Ardoq, Azure DevOps, M365 Copilot, web search) passes one gateway that checks the user&#x27;s Entra identity, enforces per-tool policies and human approval gates, and blocks actions that are not allowed. Reusable org and team skills are governed in Git, with PII masking, per-person budgets, end-to-end tracing and a regression suite with guardrail checks.</p>
+            <p class="trace">agentgateway · MCP · OpenHands · LibreChat · Azure OpenAI · Entra ID · Docker · OpenTelemetry · Grafana · Jaeger</p>
+          </article>
           <article class="card card-wide">
             <h4>Shared AI platform, built from scratch</h4>
             <p class="result">Architecture and infrastructure by me · all solutions run on it · live</p>
@@ -293,7 +300,7 @@
         </div>
         <div>
           <h3>Platform, evaluation and governance</h3>
-          <p>One shared platform that I designed and built, with its architecture, security and engineering standards, and every solution traced on accuracy, answer quality, errors, latency and cost. I screen incoming AI requests and cut 250 unused licences (€60k/year), plus €7k+/year more found in unused apps.</p>
+          <p>One shared platform that I designed and built, with its architecture, security and engineering standards, and every solution traced on accuracy, answer quality, errors, latency and cost. I screen incoming AI requests and cut 250 unused licences (€60k/year), plus €7k+/year more found in unused apps. Now architecting Unit4&#x27;s governed agent harness: sandboxed agents, MCP tools behind one gateway, human approval gates and full tracing.</p>
         </div>
         <div>
           <h3>People and adoption</h3>
@@ -309,7 +316,7 @@
         <li>
           <p class="when mono">Nov 2025 – present</p>
           <h3>Lead AI <span class="org">Unit4 · Remote, Portugal</span></h3>
-          <p>Co-created and own the AI strategy and co-manage the AI budget. Lead a team of 10 (3 direct reports) with 10 AI solutions in production across Finance, Sales Ops, People and Customer Success, saving an estimated 8,500 hours a year. Designed and built the shared AI platform from scratch, and own its architecture, security and engineering standards and AI Engineer hiring.</p>
+          <p>Co-created and own the AI strategy and co-manage the AI budget. Lead a team of 10 (3 direct reports) with 10 AI solutions in production across Finance, Sales Ops, People and Customer Success, saving an estimated 8,500 hours a year. Designed and built the shared AI platform from scratch, and own its architecture, security and engineering standards and AI Engineer hiring. Architect and lead a team of 3 building Unit4&#x27;s internal agent harness and AI Control Tower (proof of concept).</p>
         </li>
         <li>
           <p class="when mono">May 2023 – Nov 2025</p>
@@ -367,9 +374,9 @@
       </ul>
       <dl class="skills">
         <div><dt>Leadership and strategy</dt><dd>AI strategy, discovery, business cases, team leadership, hiring, AI governance, build vs buy, cost and licensing</dd></div>
-        <div><dt>AI engineering</dt><dd>Agentic workflows, RAG, document AI, knowledge graphs, NLP, embeddings, OCR, LLM evaluation</dd></div>
+        <div><dt>AI engineering</dt><dd>Agentic workflows, MCP, human-in-the-loop, RAG, document AI, knowledge graphs, NLP, embeddings, OCR, LLM evaluation</dd></div>
         <div><dt>Architecture and infrastructure</dt><dd>Solution architecture, Microsoft Azure (AI Foundry, AI Search, Azure OpenAI, Document Intelligence), infrastructure as code (Bicep, Terraform), Docker, identity and access, GCP, AWS</dd></div>
-        <div><dt>Evaluation and observability</dt><dd>Langfuse (self-hosted), Prometheus, Grafana, MLflow</dd></div>
+        <div><dt>Evaluation and observability</dt><dd>Langfuse (self-hosted), OpenTelemetry, Prometheus, Grafana, MLflow</dd></div>
         <div><dt>Programming and frameworks</dt><dd>Python, SQL, LangGraph, LangChain, LightRAG, spaCy, scikit-learn, PyTorch, TensorFlow</dd></div>
         <div><dt>Enterprise integrations</dt><dd>CRM systems, SharePoint, ServiceNow, Snowflake, Copilot Studio</dd></div>
         <div><dt>Development tools</dt><dd>Git, Azure DevOps (CI/CD), Claude Code, GitHub Copilot</dd></div>
